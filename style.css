@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f2f6fb;color:#10243e}
+header{background:#0b4f9c;color:#fff;padding:12px;display:flex;justify-content:space-between;gap:8px}
+nav{display:flex;overflow-x:auto;background:#fff;border-bottom:2px solid #0b4f9c;position:sticky;top:0}
+nav button{white-space:nowrap;background:none;color:#0b4f9c}nav .on{background:#0b4f9c;color:#fff}
+main{max-width:720px;margin:auto;padding:12px}section{background:#fff;border:1px solid #d5e2f2;border-radius:8px;padding:12px;margin-bottom:12px;overflow-x:auto}
+button,input,select,textarea{font:inherit;min-height:46px;border-radius:6px;border:1px solid #9bb5d6;padding:8px 12px}
+button{background:#0b4f9c;color:#fff;margin:4px 4px 4px 0;border:0}input,select,textarea{width:100%;background:#fff}label{display:block;margin:6px 0}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #d5e2f2;padding:6px;text-align:left}
+.bar{height:12px;background:#2f80d8;border-radius:3px}.err{color:#b00020}h2{margin:0 0 8px;font-size:19px}
+@media print{header,nav,button{display:none}}
